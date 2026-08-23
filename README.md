@@ -1,4 +1,4 @@
-content = """# 🎭 Playwright Automation Framework
+# 🎭 Playwright Automation Framework
 
 **Robust, maintainable End-to-End test suite powered by Playwright and the Page Object Model (POM)**
 
@@ -29,3 +29,60 @@ content = """# 🎭 Playwright Automation Framework
 ├── playwright.config.js           # Playwright timeouts, runners & reporters config
 ├── package.json                   # Project dependencies and test scripts
 └── README.md                      # Setup and execution guide
+```
+
+---
+
+## ⚡ Quick Start
+
+### 1. Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) (v16+) installed.
+
+### 2. Installation
+```bash
+# Clone the repository
+git clone <your-repo-link>
+cd <your-repo-folder>
+
+# Install project dependencies
+npm install
+
+# Download required browser binaries
+npx playwright install --with-deps
+```
+
+### 3. Environment Setup
+```bash
+# Create local environment file
+cp .env.example .env
+```
+> Edit `.env` with your actual test credentials and target application URL.
+
+---
+
+## 🚀 Test Execution Commands
+
+| Command | Action |
+| :--- | :--- |
+| `npx playwright test` | Run all test suites in headless mode |
+| `npx playwright test --ui` | Launch interactive Playwright **UI Mode** |
+| `npx playwright test --headed` | Execute tests with visible browser windows |
+| `npx playwright test tests/useCase1_messageBox.spec.js` | Run only Use Case 1 |
+| `npx playwright test --debug` | Open Playwright Inspector for step-by-step debugging |
+| `npx playwright show-report` | Open the generated HTML execution report |
+
+---
+
+## 📄 Core Modules
+
+- **`LoginPage.js`**: Handles authentication workflows, session storage, and input validations.
+- **`TaskBotPage.js`**: Manages complex canvas interactions, sidebar drag-and-drop, and property panel verifications.
+- **`useCase1_messageBox.spec.js`**: Validates automated task configuration and end-to-end message box scenarios.
+
+---
+
+<div align="center">
+
+Built with precision for reliable test automation.
+
+</div>
